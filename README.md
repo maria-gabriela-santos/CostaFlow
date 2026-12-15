@@ -2,7 +2,7 @@
 
 Aplicativo de controle financeiro pessoal feito em **Java**, para rodar no terminal. Ele ajuda a saber quanto ainda posso gastar, para onde vai meu dinheiro e quanto já juntei de reserva.
 
-Projeto de férias desenvolvido por Maria Gabriela Costa, **inteiramente pelo celular**.
+Projeto de férias desenvolvido por Maria Gabriela Santos da Costa, **inteiramente pelo celular**.
 
 ## Funcionalidades
 
