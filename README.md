@@ -1,28 +1,53 @@
-# 💰 CostaFlow
+# CostaFlow 💸
 
-App de **controle financeiro pessoal** em Java, feito para rodar no terminal. Projeto pessoal desenvolvido durante as férias para praticar Java e orientação a objetos.
+Aplicativo de controle financeiro pessoal feito em **Java**, para rodar no terminal. Ele ajuda a saber quanto ainda posso gastar, para onde vai meu dinheiro e quanto já juntei de reserva.
 
-## ✅ O que já funciona
-- Menu principal em loop
-- Cadastro da renda do mês
-- Registro de gastos (valor, categoria e data)
+Projeto de férias desenvolvido por Maria Gabriela Costa, **inteiramente pelo celular**.
+
+## Funcionalidades
+
+- Cadastro da renda do mês, com validação
+- Cadastro de gastos (valor, categoria e data)
 - Listagem dos gastos em formato de tabela
-- Total gasto e saldo restante, com aviso quando o gasto passa da renda
-- Total gasto por categoria
+- Total gasto e saldo restante
+- Total por categoria
 - Limite por categoria, com aviso ao ultrapassar
+- Aviso quando os gastos passam da renda
+- Remoção e edição de gastos
+- Meta de reserva, com quanto falta e porcentagem de progresso
+- Tratamento de erros de entrada: o programa não quebra se digitar letra no lugar de número
 
-## 🚧 Próximos passos
-- Remover e editar gastos
-- Deixar o app mais visual
-- Salvar os dados em arquivo (hoje ficam só na memória)
+## Como executar
 
-## 🛠️ Tecnologias e conceitos
-- Java
-- `ArrayList`, classes e objetos
-- `Scanner`, `while`, `switch` e `printf`
+1. Tenha o Java instalado.
+2. Baixe o arquivo `Main.java`.
+3. No terminal, rode `javac Main.java` e depois `java Main`.
 
-## ▶️ Como executar
-Compile e rode o arquivo `Main.java` em qualquer ambiente Java, como o Programiz.
+Também roda em compiladores online, como o Programiz.
 
-## 🚧 Status
-Em desenvolvimento.
+## Tecnologias e conceitos usados
+
+Java, `Scanner`, `ArrayList`, classes, laços (`for`, `while`, `do while`), `switch`, `try/catch`.
+
+## Limitações
+
+Os dados ficam **só na memória**: ao fechar o programa, tudo é apagado.
+
+## O que aprendi
+
+No começo, eu achava que não ia conseguir fazer um programa em Java, e ficava nervosa toda vez que aparecia um erro. Com o projeto, entendi que errar faz parte do processo e que aprender com os erros me torna uma programadora melhor.
+
+Entre as descobertas, as que mais marcaram foram:
+- **`ArrayList`**, que guarda os gastos e cresce sozinho;
+- como o Java **diferencia maiúsculas de minúsculas**, e como isso pode causar erros;
+- **classes**, para organizar os dados do gasto e do limite;
+- **`try/catch`**, que impede o programa de quebrar quando a pessoa digita letra no lugar de número. Foi o que eu mais gostei de usar.
+
+Fiz tudo pelo celular, sem notebook. Apesar das limitações, fiz o que estava ao meu alcance, e isso me ensinou a persistir.
+
+## Próximos passos
+
+- Deixar o projeto mais bonito: já tenho o design das telas pronto no Figma.
+- Organizar o layout para rodar de forma mais agradável no terminal.
+- Salvar e carregar os dados em arquivo.
+- Futuramente, com um notebook, melhorar a organização do código e, quem sabe, transformar o CostaFlow em um aplicativo próprio.
